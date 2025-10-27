@@ -1,5 +1,3 @@
-# Os primeiros passos em Neo4j...
-
 ### Relacionamentos
 É o vínculo entre os nós (entidade) e a interação ([]) que estabelecem entre si com ou sem sentido (->, - ; <-).  
 Símbolos:
