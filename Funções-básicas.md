@@ -9,3 +9,11 @@ Exemplo: O relacionamento de Celeste e Piedade em que o nó Celeste esta indo VI
 ***
 **(Celeste)-[VISITAR]->(Piedade)**
 ***
+
+### SET
+
+### DELETE
+
+### FOR IT
+
+### MERGE
