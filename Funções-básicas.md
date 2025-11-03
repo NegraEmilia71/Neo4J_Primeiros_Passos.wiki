@@ -9,11 +9,20 @@ Exemplo: O relacionamento de Celeste e Piedade em que o nó Celeste esta indo VI
 ***
 **(Celeste)-[VISITAR]->(Piedade)**
 ***
-
+### MATCH
+### CREATE
+### WHERE 
+### RETURN
+### ORDEM BY
+### LIMIT
+### DISTINCT
+### CONSTRAINT
+### CALL
+### LOAD
+### WITH
+### HEADERS 
+### IN TRANSACTIONS OF
 ### SET
-
 ### DELETE
-
 ### FOR IT
-
 ### MERGE
